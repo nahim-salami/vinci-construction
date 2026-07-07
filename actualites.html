@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actualités — VINCI Construction</title>
+  <meta name="description" content="Toutes les actualités de VINCI Construction : projets, innovation et engagements." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <a href="index.html" class="topbar__group">VINCI</a>
+        <div class="topbar__right">
+          <nav class="lang" aria-label="Langue">
+            <a href="actualites.html" class="lang__link is-active">FR</a>
+            <span class="lang__sep">/</span>
+            <a href="en/actualites.html" class="lang__link">EN</a>
+          </nav>
+          <a href="index.html#contact" class="topbar__contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="Accueil VINCI Construction">
+          <span class="brand__vinci">VINCI</span>
+          <span class="brand__sub">Construction</span>
+        </a>
+        <nav class="mainnav" id="mainnav" aria-label="Navigation principale">
+          <ul class="mainnav__list">
+            <li class="mainnav__item"><a href="qui-nous-sommes.html" class="mainnav__link">Qui nous sommes</a></li>
+            <li class="mainnav__item"><a href="index.html#faire" class="mainnav__link">Ce que nous faisons</a></li>
+            <li class="mainnav__item"><a href="index.html#agir" class="mainnav__link">Comment nous agissons</a></li>
+            <li class="mainnav__item"><a href="carrieres.html" class="mainnav__link">Nous rejoindre</a></li>
+            <li class="mainnav__item"><a href="actualites.html" class="mainnav__link">Actualités</a></li>
+          </ul>
+        </nav>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <nav class="crumb" aria-label="Fil d'Ariane">
+      <div class="container crumb__inner">
+        <a href="index.html">Accueil</a>
+        <span class="crumb__sep">/</span>
+        <span>Actualités</span>
+      </div>
+    </nav>
+
+    <section class="section" style="padding-top:3rem;">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Actualités</span>
+          <h1 class="section__title">Toute l'actualité du groupe</h1>
+        </div>
+
+        <div class="filterbar" id="filterBar">
+          <button class="regionbtn is-active" data-cat="all">Tout</button>
+          <button class="regionbtn" data-cat="Projet">Projets</button>
+          <button class="regionbtn" data-cat="Innovation">Innovation</button>
+          <button class="regionbtn" data-cat="Engagement">Engagements</button>
+          <button class="regionbtn" data-cat="Groupe">Groupe</button>
+        </div>
+
+        <!-- À la une -->
+        <article class="news-feature" data-cat="Projet">
+          <div class="news-feature__media">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1400&q=80" alt="Ouvrage d'architecture moderne" />
+          </div>
+          <div class="news-feature__body">
+            <span class="news-feature__cat">À la une · Projet</span>
+            <h2 class="news-feature__title"><a href="article.html">Lorem ipsum dolor sit amet consectetur elit adipiscing</a></h2>
+            <p class="news-feature__excerpt">Praesent commodo cursus magna, vel scelerisque nisl consectetur et. Aenean lacinia bibendum nulla sed consectetur. Cras mattis consectetur purus sit amet fermentum.</p>
+            <a href="article.html" class="btn btn--primary btn--sm">Lire l'article</a>
+          </div>
+        </article>
+
+        <!-- Grille -->
+        <div class="cards cards--3" id="newsGrid">
+          <article class="post" data-cat="Innovation">
+            <a href="article.html" class="post__media">
+              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" alt="Ouvriers sur un chantier" />
+              <span class="post__cat">Innovation</span>
+            </a>
+            <div class="post__body">
+              <time class="post__date">26 juin 2026</time>
+              <h3 class="post__title"><a href="article.html">Vestibulum id ligula porta felis euismod semper</a></h3>
+              <p class="post__excerpt">Nullam quis risus eget urna mollis ornare vel eu leo. Cras mattis consectetur purus.</p>
+            </div>
+          </article>
+
+          <article class="post" data-cat="Engagement">
+            <a href="article.html" class="post__media">
+              <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1200&q=80" alt="Pont et infrastructure" />
+              <span class="post__cat">Engagement</span>
+            </a>
+            <div class="post__body">
+              <time class="post__date">14 juin 2026</time>
+              <h3 class="post__title"><a href="article.html">Donec ullamcorper nulla non metus auctor fringilla</a></h3>
+              <p class="post__excerpt">Maecenas faucibus mollis interdum. Morbi leo risus, porta ac consectetur ac.</p>
+            </div>
+          </article>
+
+          <article class="post" data-cat="Groupe">
+            <a href="article.html" class="post__media">
+              <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80" alt="Réunion d'équipe" />
+              <span class="post__cat">Groupe</span>
+            </a>
+            <div class="post__body">
+              <time class="post__date">2 juin 2026</time>
+              <h3 class="post__title"><a href="article.html">Integer posuere erat a ante venenatis dapibus</a></h3>
+              <p class="post__excerpt">Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.</p>
+            </div>
+          </article>
+
+          <article class="post" data-cat="Projet">
+            <a href="article.html" class="post__media">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80" alt="Chantier au coucher du soleil" />
+              <span class="post__cat">Projet</span>
+            </a>
+            <div class="post__body">
+              <time class="post__date">21 mai 2026</time>
+              <h3 class="post__title"><a href="article.html">Aenean eu leo quam pellentesque ornare sem</a></h3>
+              <p class="post__excerpt">Nullam id dolor id nibh ultricies vehicula ut id elit. Curabitur blandit tempus.</p>
+            </div>
+          </article>
+
+          <article class="post" data-cat="Innovation">
+            <a href="article.html" class="post__media">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Intelligence artificielle" />
+              <span class="post__cat">Innovation</span>
+            </a>
+            <div class="post__body">
+              <time class="post__date">9 mai 2026</time>
+              <h3 class="post__title"><a href="article.html">Cras justo odio dapibus ac facilisis in egestas</a></h3>
+              <p class="post__excerpt">Etiam porta sem malesuada magna mollis euismod. Donec sed odio dui.</p>
+            </div>
+          </article>
+
+          <article class="post" data-cat="Engagement">
+            <a href="article.html" class="post__media">
+              <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80" alt="Nature et forêt" />
+              <span class="post__cat">Engagement</span>
+            </a>
+            <div class="post__body">
+              <time class="post__date">28 avril 2026</time>
+              <h3 class="post__title"><a href="article.html">Nulla vitae elit libero a pharetra augue faucibus</a></h3>
+              <p class="post__excerpt">Duis mollis, est non commodo luctus, nisi erat porttitor ligula.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <div class="footer__bottom-inner">
+        <p>© 2026 VINCI Construction — Reproduction à but pédagogique. Contenu de démonstration (Lorem ipsum).</p>
+        <ul class="footer__legal">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="carte.html">Carte</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" aria-label="Remonter en haut">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/news.js"></script>
+</body>
+</html>

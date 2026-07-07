@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carte interactive — VINCI Construction</title>
+  <meta name="description" content="Explorez la présence internationale de VINCI Construction région par région sur une carte interactive." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <a href="index.html" class="topbar__group">VINCI</a>
+        <div class="topbar__right">
+          <nav class="lang" aria-label="Langue">
+            <a href="carte.html" class="lang__link is-active">FR</a>
+            <span class="lang__sep">/</span>
+            <a href="en/carte.html" class="lang__link">EN</a>
+          </nav>
+          <a href="index.html#contact" class="topbar__contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="navbar">
+      <div class="container navbar__inner">
+        <a href="index.html" class="brand" aria-label="Accueil VINCI Construction">
+          <span class="brand__vinci">VINCI</span>
+          <span class="brand__sub">Construction</span>
+        </a>
+        <nav class="mainnav" id="mainnav" aria-label="Navigation principale">
+          <ul class="mainnav__list">
+            <li class="mainnav__item"><a href="qui-nous-sommes.html" class="mainnav__link">Qui nous sommes</a></li>
+            <li class="mainnav__item"><a href="index.html#faire" class="mainnav__link">Ce que nous faisons</a></li>
+            <li class="mainnav__item"><a href="index.html#agir" class="mainnav__link">Comment nous agissons</a></li>
+            <li class="mainnav__item"><a href="carrieres.html" class="mainnav__link">Nous rejoindre</a></li>
+            <li class="mainnav__item"><a href="actualites.html" class="mainnav__link">Actualités</a></li>
+          </ul>
+        </nav>
+        <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <nav class="crumb" aria-label="Fil d'Ariane">
+      <div class="container crumb__inner">
+        <a href="index.html">Accueil</a>
+        <span class="crumb__sep">/</span>
+        <span>Carte interactive</span>
+      </div>
+    </nav>
+
+    <section class="section" style="padding-top:3.5rem;">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__kicker">Présence internationale</span>
+          <h1 class="section__title">Explorez notre présence, région par région</h1>
+          <p class="section__intro">Cliquez sur une région de la carte ou sur un bouton pour découvrir nos implantations.</p>
+        </div>
+
+        <div class="mapwrap">
+          <div class="mapstage">
+            <svg class="mapstage__dots" viewBox="0 0 800 460" role="img" aria-label="Carte du monde stylisée avec régions cliquables">
+              <!-- continents stylisés -->
+              <g fill="rgba(255,255,255,.10)">
+                <path d="M120,120 q40,-40 110,-25 q60,10 60,55 q0,50 -50,70 q-20,40 -70,45 q-55,5 -70,-45 q-15,-55 10,-95 Z"/>
+                <path d="M250,250 q10,60 40,110 q20,35 15,60 q-10,20 -35,5 q-40,-40 -55,-110 q-10,-55 15,-80 q15,-10 25,15 Z"/>
+                <path d="M360,110 q60,-30 120,-15 q40,10 35,50 q-5,35 -45,45 q-30,30 -80,25 q-45,-5 -55,-50 q-8,-45 30,-55 Z"/>
+                <path d="M420,215 q40,-10 70,20 q30,35 20,90 q-10,45 -45,55 q-30,5 -45,-30 q-25,-55 -20,-105 q3,-25 20,-30 Z"/>
+                <path d="M560,150 q70,-25 120,10 q35,30 20,70 q-20,45 -75,45 q-55,0 -80,-45 q-20,-55 15,-80 Z"/>
+                <path d="M640,300 q35,-10 55,15 q18,28 0,50 q-25,22 -55,8 q-25,-15 -20,-45 q4,-22 20,-28 Z"/>
+              </g>
+
+              <!-- hotspots -->
+              <g class="region-hot" data-region="europe" tabindex="0" role="button" aria-label="Europe">
+                <circle class="ring" cx="410" cy="150" r="12"/>
+                <circle class="pulse" cx="410" cy="150" r="9"/>
+              </g>
+              <g class="region-hot" data-region="afrique" tabindex="0" role="button" aria-label="Afrique et Moyen-Orient">
+                <circle class="ring" cx="455" cy="270" r="12"/>
+                <circle class="pulse" cx="455" cy="270" r="9"/>
+              </g>
+              <g class="region-hot" data-region="ameriques" tabindex="0" role="button" aria-label="Amériques">
+                <circle class="ring" cx="200" cy="180" r="12"/>
+                <circle class="pulse" cx="200" cy="180" r="9"/>
+              </g>
+              <g class="region-hot" data-region="asie" tabindex="0" role="button" aria-label="Asie">
+                <circle class="ring" cx="615" cy="185" r="12"/>
+                <circle class="pulse" cx="615" cy="185" r="9"/>
+              </g>
+              <g class="region-hot" data-region="oceanie" tabindex="0" role="button" aria-label="Océanie">
+                <circle class="ring" cx="670" cy="330" r="12"/>
+                <circle class="pulse" cx="670" cy="330" r="9"/>
+              </g>
+            </svg>
+          </div>
+
+          <aside class="mappanel" id="mapPanel" aria-live="polite">
+            <!-- rempli par JS -->
+          </aside>
+        </div>
+
+        <div class="regionbtns" id="regionBtns">
+          <button class="regionbtn is-active" data-region="europe">Europe</button>
+          <button class="regionbtn" data-region="afrique">Afrique &amp; Moyen-Orient</button>
+          <button class="regionbtn" data-region="ameriques">Amériques</button>
+          <button class="regionbtn" data-region="asie">Asie</button>
+          <button class="regionbtn" data-region="oceanie">Océanie</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <div class="footer__bottom-inner">
+        <p>© 2026 VINCI Construction — Reproduction à but pédagogique. Contenu de démonstration (Lorem ipsum).</p>
+        <ul class="footer__legal">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="totop" id="toTop" aria-label="Remonter en haut">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/carte.js"></script>
+</body>
+</html>
